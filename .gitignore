@@ -9,11 +9,24 @@ venv/
 ENV/
 .venv
 
-## FastAPI / Uvicorn
-instance/
+## Database
 *.db
 *.sqlite
 *.sqlite3
+*.db-shm
+*.db-wal
+
+## .NET build artifacts
+backend/**/bin/
+backend/**/obj/
+*.user
+*.suo
+*.csproj.user
+
+## Node
+frontend/node_modules/
+frontend/dist/
+frontend/build/
 
 ## IDE
 .idea/
